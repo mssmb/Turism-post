@@ -1,0 +1,150 @@
+@font-face {
+    font-family: "mertto";
+    src: url("mertto-modern-demo/MerttoModernDemo-Regular.otf") format("opentype");
+    font-display: swap;
+}
+
+body {
+    margin: 0;
+    background-color:#ffffffeb;
+}
+
+#title {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    width: 100%;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    background: linear-gradient(to left, rgba(255, 255, 255, 0.451), rgba(255, 255, 255, 0)), url("images/kyoto-shrine.webp");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    position: relative;  
+}
+
+#main-title {
+    color: #f01111ed;
+    font-family: "mertto", sans-serif;
+    font-weight: bold;
+    margin: 0;
+    font-size: 100px;
+    text-shadow: -4px 4px 1px #5d0404;
+}
+
+#welcoming {
+    margin-top: 0;
+    font-family: "Dela Gothic One", sans-serif;
+    color: #f01111ed;
+    font-size: 15px;
+    background-color:rgb(244, 252, 252);
+    width: 180px;
+    padding: 2px 7px;
+    border: 2px solid azure;
+    border-radius: 15px;
+}
+
+#description {
+    color:#383535;
+    width: 400px;
+    margin: 0 0 0 0;
+    background-color: rgba(255, 255, 255, 0.605);
+    padding: 20px 20px;
+    font-family: "Cormorant Garamond", sans-serif;
+    font-size: 30px;
+    font-weight: light;
+}
+
+#description:hover {
+font-size: 31px;
+}
+
+#body {
+    display: flex;
+    justify-content:center;
+    column-gap: 150px;
+    text-align: center;
+    margin: 0;
+    background: linear-gradient(to left, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0)), url("images/zen.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+#activities {
+    font-family: "Cormorant Garamond", sans-serif;
+    font-size: 40px;
+    font-weight: bolder;
+    text-align: center;
+    margin-top: 0px;
+    color: #383535;
+    width: 700px;
+    margin: 20px auto 20px auto;
+}
+
+.flex {
+    width: 300px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    justify-content: flex-start;
+    border: 4px solid #f1f1f1;
+    padding: 20px 20px 20px 20px;
+    border-radius: 5px;
+    background: #fefefecc;
+    color: #383535;
+}
+
+.top {
+    font-family: "Cormorant Garamond", sans-serif;
+    font-size: 30px;
+    font-weight: light;
+    text-align: center;
+}
+
+.top-descriptions {
+    font-family: "Cormorant Garamond", sans-serif;
+    font-size: 20px;
+    font-weight: light;
+}
+
+.body-images {
+    width: 200px;
+    height: 200px;
+    border: 5px solid #f1f1f1;
+    border-radius: 50%;
+}
+
+.body-images:hover {
+    width: 210px;
+    height: 210px;
+    border: 5px solid white;
+    border-radius: 50%;
+}
+
+#footer {
+    display: flex;
+    margin: 90px 70px 90px 70px;
+    text-align: justify;
+    column-gap: 30px;
+
+}
+
+#autumn {
+    width: 600px;
+    margin-top: 50px;
+}
+
+#season {
+    font-family: "Cormorant Garamond", sans-serif;
+    font-size: 20px;
+    font-weight: light;
+    writing-mode: vertical-rl;
+    margin-top: 50px;
+}
+
+#maples {
+    font-family: "Cormorant Garamond", sans-serif;
+    font-size: 40px;
+    width: 500px;
+}
